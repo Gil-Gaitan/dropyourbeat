@@ -1,8 +1,14 @@
-# Build outputs
+# Build / tooling
 bin/
 obj/
 .dist/
+dist/
+node_modules/
+fable_modules/
+**/*.fs.js
 
-# macOS
+# Local-only (not pushed; public repo)
+local-dev/
+
+# OS
 .DS_Store
-

@@ -1,7 +1,19 @@
-# DROP YOUR BEAT
+# Drop Your Beat
 
-## Stack
+F# → [Fable](https://fable.io/) → Vite. Restore tools: `dotnet tool restore`.
 
-### F sharp
+## Dev
 
-resource: <https://fable.io/docs/getting-started/your-first-fable-project.html>
+```bash
+dotnet tool restore
+npm install
+npm run dev
+```
+
+Opens **http://localhost:5173/**. Polling file watcher is on by default (helps OneDrive / virtual folders). [Fable + browser](https://fable.io/docs/getting-started/javascript.html).
+
+## Build
+
+```bash
+npm run build
+```
